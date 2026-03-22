@@ -1,4 +1,5 @@
 # Day 1 (22-03-2026)
+(Levels completed : Beginner, Intermediate & Advanced)
 
 ## Beginner Level Question : Remove Duplicates from Sorted Array
 Link : [https://leetcode.com/problems/remove-duplicates-from-sorted-array/](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
